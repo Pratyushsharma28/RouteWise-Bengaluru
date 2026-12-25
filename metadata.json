@@ -1,0 +1,6 @@
+{
+  "name": "RouteWise Bengaluru",
+  "description": "Smart public transportation journey planner for Bengaluru combining BMTC buses, Namma Metro, and walking connections to compare fares, duration, transfers, and walking distance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
